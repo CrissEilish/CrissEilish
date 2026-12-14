@@ -66,7 +66,7 @@
 <!-- ABOUT SECTION -->
 ### 👨‍💻 About Me
 
-- 🎓 **Education:** Computer Science student at **UPTMA** *(Zulia, Venezuela)* and **Harvard CS50x** alumnus.
+- 🎓 **Education:** Computer Science student at **UPTMA** *(Zulia, Venezuela)* and **Harvard CS50** alumnus.
 - 🛠️ **Day-to-day:** Architecting web applications, backend automations, and Linux/Cloudflare environments while building and learning in public.
 - 🤝 **Collaborations:** Always open to discussing **PHP/Laravel**, **Python**, developer tooling, and student or open-source initiatives.
 - 🚀 **Currently refining:** Resilient server architecture, production Docker workflows, and cleaner debugging pipelines.
