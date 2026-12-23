@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/Location-Zulia%2C%20Venezuela-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
   <img src="https://img.shields.io/badge/Focus-PHP%20%7C%20Python%20%7C%20Cloudflare%20Edge-0F172A?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Focus" />
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0F172A?style=for-the-badge&logo=sparkles&logoColor=A855F7" alt="Pronouns" />
+  <img src="https://status.heycriss.dev/api/badge.svg" alt="Status" />
 </p>
 
 <br />
